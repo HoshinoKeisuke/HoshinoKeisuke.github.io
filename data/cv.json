@@ -1,5 +1,5 @@
 {
-  "revision": "db6af5bede9cb957d3f0c342a6be38eb94260032",
+  "revision": "f4a76e1d314475be8e46ac88494eb6c205f59c89",
   "entries": [
     {
       "DOI": "10.21136/HS.2024.14",
@@ -247,6 +247,29 @@
       "keyword": "nr-talk",
       "note": "Computer Science and Category Theory (CSCAT2026), Fukui, Japan",
       "title": "Strong subgenericity and the Structure-Semantics adjunction for T-operads",
+      "type": ""
+    },
+    {
+      "URL": "https://www.math.kyoto-u.ac.jp/en/event/seminar/6131",
+      "author": [
+        {
+          "family": "Hoshino",
+          "given": "Keisuke"
+        }
+      ],
+      "id": "rims-colloquium-2026",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "keyword": "iv-talk",
+      "note": "RIMS Colloquium, Kyoto University, Kyoto, Japan",
+      "title": "When Categories Become Objects",
       "type": ""
     },
     {
