@@ -1,5 +1,5 @@
 {
-  "revision": "f4a76e1d314475be8e46ac88494eb6c205f59c89",
+  "revision": "0cd3e581f1e0d7cf2404339cb84d05c2a044fc77",
   "entries": [
     {
       "DOI": "10.21136/HS.2024.14",
@@ -267,7 +267,7 @@
           ]
         ]
       },
-      "keyword": "iv-talk",
+      "keyword": "nr-talk",
       "note": "RIMS Colloquium, Kyoto University, Kyoto, Japan",
       "title": "When Categories Become Objects",
       "type": ""
